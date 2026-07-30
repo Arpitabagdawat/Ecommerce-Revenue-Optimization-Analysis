@@ -260,9 +260,10 @@ Python was used for Exploratory Data Analysis (EDA).
 
 **Arpita Bagdawat**
 
-- 📧 Email: *Add your email here*
-- 💼 LinkedIn: *Add your LinkedIn profile*
+- 📧 Email: arpitabagdawat@mail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/arpitabagdawat-dataanalyst/
 - 🐙 GitHub: https://github.com/Arpitabagdawat
+
 
 ---
 
